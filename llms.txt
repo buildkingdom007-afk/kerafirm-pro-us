@@ -1,0 +1,29 @@
+# KeraFirm Pro Product Guide
+
+> Independent, affiliate-funded routine guide about KeraFirm Pro, a topical brush-on nail and cuticle serum. Not the manufacturer or seller. Facts checked 5 December 2026.
+
+## Key facts
+- Application: 4 times daily (twice morning, twice afternoon); brush on the nail, cotton swab on the cuticle, per the label.
+- Supply: 1 oz (30 mL) per bottle; days per bottle not published.
+- Allergens: almond oil and essential oils; external use only.
+- No clinical trial of the finished product was found.
+- Listed ingredients: Isopropyl Palmitate; Undecylenic Acid USP 5%; Almond Oil (Prunus amygdalus dulcis); Flaxseed Oil (Linum usitatissimum); Tea Tree Essential Oil (Melaleuca alternifolia); Aloe Vera Leaf Extract (Aloe barbadensis); DL-Alpha Tocopherol Acetate (Vitamin E); Lemongrass Oil (Cymbopogon citratus); Lavender Oil (Lavandula angustifolia)
+- Package prices shown: 2 Bottles $79/bottle ($9.99 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://kerafirm-pro-us.vercel.app/): overview and product information
+- [Ingredients](https://kerafirm-pro-us.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://kerafirm-pro-us.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://kerafirm-pro-us.vercel.app/#pricing): package options
+- [FAQ](https://kerafirm-pro-us.vercel.app/#faq): 10 questions
+- [Sources](https://kerafirm-pro-us.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://kerafirm-pro-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://kerafirm-pro-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://kerafirm-pro-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://kerafirm-pro-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://kerafirm-pro-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://kerafirm-pro-us.vercel.app/refund-policy/)
